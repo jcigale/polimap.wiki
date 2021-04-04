@@ -1,0 +1,1 @@
+PoliMap will show the transition of the different states political leanings throughout history. 
